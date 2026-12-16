@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Serena | The women-first smart wake-up</title>
+
+<meta name="description" content="Serena is a women-first smart sleep mask in development, designed to help women wake up more gently.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --wine:#460025;
+  --lilac:#F0EDFA;
+  --pink:#EDBED3;
+  --lime:#D2E65A;
+  --orange:#FF684D;
+  --lavender:#C6B9EB;
+  --ink:#321526;
+  --serif:'Bodoni Moda',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif;
+  --pad:6vw;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  background:var(--lilac);
+  color:var(--wine);
+  font-family:var(--sans);
+  font-size:clamp(16px,1.25vw,22px);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,p,figure {
+  margin:0;
+}
+
+h1,h2,h3 {
+  font-family:var(--serif);
+  font-weight:500;
+  letter-spacing:-.065em;
+  line-height:1.08;
+  text-wrap:balance;
+}
+
+h2 {
+  font-size:clamp(48px,5.7vw,110px);
+}
+
+h3 {
+  font-size:clamp(30px,2.8vw,52px);
+}
+
+p {
+  text-wrap:pretty;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+a:hover {
+  text-decoration:underline;
+  text-underline-offset:5px;
+}
+
+::selection {
+  background:var(--lime);
+  color:var(--wine);
+}
+
+section {
+  scroll-margin-top:20px;
+}
+
+/* NAVIGATION */
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:24px var(--pad);
+}
+
+.brand {
+  font-family:var(--serif);
+  font-size:34px;
+  font-weight:500;
+  letter-spacing:-.085em;
+  line-height:1;
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  gap:3vw;
+  font-size:15px;
+  font-weight:500;
+}
+
+.header-status {
+  font-size:13px;
+  color:var(--wine);
+}
+
+/* HERO */
+
+.hero {
+  display:grid;
+  grid-template-columns:48% 52%;
+  align-items:center;
+  padding:4vw var(--pad) 8vw;
+  overflow:hidden;
+}
+
+.hero-copy {
+  position:relative;
+  z-index:1;
+  padding-right:3vw;
+}
+
+.hero h1 {
+  font-size:13.5vw;
+  line-height:1.05;
+  letter-spacing:-.095em;
+  margin-left:-.045em;
+  font-weight:500;
+}
+
+.tagline {
+  font-family:var(--serif);
+  font-size:clamp(25px,2.55vw,50px);
+  letter-spacing:-.055em;
+  line-height:1.2;
+  margin:2vw 0;
+}
+
+.hero-description {
+  max-width:36ch;
+  color:#664255;
+}
+
+.hero-image {
+  width:100%;
+  height:clamp(500px,49vw,900px);
+  overflow:hidden;
+  border-radius:50% 50% 0 0 / 36% 36% 0 0;
+  background:var(--pink);
+}
+
+.hero-image img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 50%;
+}
+
+.hero-visual figcaption {
+  text-align:right;
+  margin-top:12px;
+  font-size:12px;
+  color:#76556A;
+}
+
+.button {
+  display:inline-block;
+  background:var(--wine);
+  color:var(--lilac);
+  padding:17px 30px;
+  font-size:16px;
+  font-weight:500;
+  margin-top:35px;
+  border-radius:3px;
+  transition:background .2s,color .2s;
+}
+
+.button:hover {
+  background:var(--lime);
+  color:var(--wine);
+  text-decoration:none;
+}
+
+/* THE PROBLEM */
+
+.problem {
+  background:var(--wine);
+  color:var(--lilac);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:8vw;
+  padding:8vw var(--pad);
+}
+
+.problem h2 {
+  font-size:clamp(50px,5.8vw,110px);
+  max-width:13ch;
+}
+
+.problem-stat {
+  font-family:var(--serif);
+  font-size:clamp(120px,15vw,280px);
+  line-height:1;
+  letter-spacing:-.1em;
+  color:var(--lime);
+  display:block;
+  margin-left:-.045em;
+  margin-bottom:20px;
+}
+
+.problem p {
+  font-size:clamp(20px,1.8vw,34px);
+  max-width:25ch;
+  line-height:1.35;
+}
+
+.source {
+  display:inline-block;
+  font-size:12px;
+  color:var(--pink);
+  margin-top:25px;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+
+/* WAKE-UP EXPERIENCE */
+
+.experience {
+  padding:10vw var(--pad);
+}
+
+.experience-title {
+  max-width:16ch;
+  margin-bottom:6vw;
+}
+
+.experience-layout {
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:10vw;
+  align-items:center;
+}
+
+.experience-copy p {
+  max-width:36ch;
+  margin-bottom:24px;
+}
+
+.experience-copy p:last-child {
+  margin-bottom:0;
+}
+
+.experience-copy strong {
+  font-weight:600;
+}
+
+.demo {
+  min-width:0;
+}
+
+.demo label {
+  display:block;
+  font-size:16px;
+  font-weight:500;
+}
+
+.demo output {
+  display:block;
+  font-family:var(--serif);
+  font-size:clamp(68px,7vw,140px);
+  line-height:1.2;
+  letter-spacing:-.075em;
+  margin-top:8px;
+}
+
+.demo svg {
+  width:100%;
+  display:block;
+  margin:16px 0;
+  overflow:visible;
+}
+
+.demo input {
+  -webkit-appearance:none;
+  appearance:none;
+  width:100%;
+  height:4px;
+  background:var(--wine);
+  border-radius:0;
+  margin:20px 0;
+  cursor:pointer;
+}
+
+.demo input::-webkit-slider-thumb {
+  -webkit-appearance:none;
+  width:25px;
+  height:25px;
+  background:var(--wine);
+  border-radius:50%;
+  border:3px solid var(--lilac);
+  box-shadow:0 0 0 1px var(--wine);
+}
+
+.demo input::-moz-range-thumb {
+  width:21px;
+  height:21px;
+  background:var(--wine);
+  border:3px solid var(--lilac);
+  border-radius:50%;
+  box-shadow:0 0 0 1px var(--wine);
+}
+
+.demo input:focus-visible {
+  outline:2px solid var(--wine);
+  outline-offset:15px;
+}
+
+.range-labels {
+  display:flex;
+  justify-content:space-between;
+  font-size:14px;
+  font-weight:500;
+}
+
+.window-text {
+  margin-top:28px;
+  font-size:clamp(18px,1.5vw,27px);
+  max-width:36ch;
+  line-height:1.4;
+}
+
+.demo-note {
+  font-size:13px;
+  color:#76556A;
+  margin-top:14px;
+}
+
+/* WOMEN FIRST */
+
+.women {
+  background:var(--pink);
+  padding:9vw var(--pad);
+}
+
+.women-layout {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:end;
+  gap:8vw;
+}
+
+.moon-art {
+  display:block;
+  width:100%;
+  max-width:430px;
+  margin-bottom:5vw;
+}
+
+.women h2 {
+  max-width:13ch;
+}
+
+.women-copy p {
+  max-width:40ch;
+  margin-bottom:24px;
+}
+
+.women-copy p:last-child {
+  margin:0;
+}
+
+/* SURVEY */
+
+.research {
+  padding:10vw var(--pad);
+}
+
+.research-heading {
+  display:grid;
+  grid-template-columns:1fr .65fr;
+  align-items:end;
+  gap:8vw;
+  margin-bottom:6vw;
+}
+
+.research-heading h2 {
+  max-width:15ch;
+}
+
+.research-heading p {
+  max-width:32ch;
+  color:#664255;
+}
+
+.findings {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10vw;
+  padding-top:4vw;
+  border-top:1px solid #46002545;
+}
+
+.finding-number {
+  font-family:var(--serif);
+  font-size:clamp(100px,12vw,220px);
+  letter-spacing:-.09em;
+  line-height:1;
+  margin-bottom:24px;
+  display:block;
+}
+
+.findings p {
+  max-width:33ch;
+  font-size:clamp(18px,1.5vw,28px);
+  line-height:1.5;
+}
+
+.research-note {
+  font-size:13px;
+  color:#76556A;
+  margin-top:45px;
+}
+
+/* WHAT'S NEXT */
+
+.next {
+  background:var(--lavender);
+  padding:9vw var(--pad);
+}
+
+.next h2 {
+  max-width:17ch;
+  margin-bottom:6vw;
+}
+
+.plan-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8vw;
+  padding:3vw 0;
+  border-top:1px solid #46002555;
+  align-items:start;
+}
+
+.plan-row:last-child {
+  border-bottom:1px solid #46002555;
+}
+
+.plan-row p {
+  max-width:44ch;
+}
+
+/* FOUNDERS */
+
+.team {
+  padding:10vw var(--pad);
+}
+
+.team h2 {
+  max-width:17ch;
+  margin-bottom:7vw;
+}
+
+.founders {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:5vw;
+}
+
+.founders h3 {
+  font-size:clamp(29px,2.9vw,58px);
+  margin-bottom:14px;
+}
+
+.role {
+  display:block;
+  font-size:15px;
+  font-weight:600;
+  margin-bottom:22px;
+}
+
+.founders p {
+  max-width:35ch;
+  font-size:clamp(15px,1.1vw,20px);
+  color:#664255;
+}
+
+.founders article {
+  min-width:0;
+}
+
+/* FOOTER */
+
+footer {
+  padding:6vw var(--pad) 3vw;
+  background:var(--wine);
+  color:var(--lilac);
+  overflow:hidden;
+}
+
+.footer-logo {
+  font-family:var(--serif);
+  font-size:24vw;
+  letter-spacing:-.095em;
+  line-height:1.1;
+  text-align:center;
+  font-weight:500;
+  margin-bottom:4vw;
+}
+
+.footer-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  font-size:14px;
+  padding-top:24px;
+  border-top:1px solid #ffffff40;
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+
+  :root {
+    --pad:6vw;
+  }
+
+  header {
+    padding:22px var(--pad);
+  }
+
+  nav {
+    display:none;
+  }
+
+  .brand {
+    font-size:30px;
+  }
+
+  .header-status {
+    font-size:12px;
+  }
+
+  .hero {
+    grid-template-columns:1fr;
+    gap:40px;
+    padding-top:45px;
+    padding-bottom:65px;
+  }
+
+  .hero-copy {
+    padding-right:0;
+  }
+
+  .hero h1 {
+    font-size:28vw;
+  }
+
+  .tagline {
+    font-size:clamp(26px,6vw,48px);
+    margin:24px 0;
+  }
+
+  .hero-description {
+    max-width:42ch;
+  }
+
+  .hero-image {
+    height:100vw;
+    max-height:680px;
+  }
+
+  .problem,
+  .experience-layout,
+  .women-layout,
+  .research-heading,
+  .findings,
+  .founders {
+    grid-template-columns:1fr;
+    gap:45px;
+  }
+
+  .problem,
+  .experience,
+  .women,
+  .research,
+  .next,
+  .team {
+    padding:75px var(--pad);
+  }
+
+  .problem h2,
+  h2 {
+    font-size:clamp(45px,10vw,78px);
+  }
+
+  .problem-stat {
+    font-size:31vw;
+  }
+
+  .experience-title,
+  .research-heading,
+  .next h2,
+  .team h2 {
+    margin-bottom:45px;
+  }
+
+  .moon-art {
+    margin-bottom:45px;
+  }
+
+  .findings {
+    padding-top:40px;
+  }
+
+  .finding-number {
+    font-size:25vw;
+  }
+
+  .plan-row {
+    grid-template-columns:1fr;
+    gap:16px;
+    padding:32px 0;
+  }
+
+  .founders {
+    gap:42px;
+  }
+
+  .founders article+article {
+    padding-top:35px;
+    border-top:1px solid #46002535;
+  }
+
+  .founders p {
+    max-width:46ch;
+  }
+
+  footer {
+    padding:55px var(--pad) 30px;
+  }
+
+  .footer-logo {
+    font-size:28vw;
+  }
+
+  .footer-bottom {
+    flex-wrap:wrap;
+    font-size:13px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior:auto;
+  }
+}
+
+</style>
+</head>
+
+<body id="top">
+
+<header>
+
+  <a href="#top" class="brand">Serena</a>
+
+  <nav aria-label="Main navigation">
+    <a href="#experience">How it works</a>
+    <a href="#women">Why women</a>
+    <a href="#research">Our research</a>
+    <a href="#team">Founders</a>
+  </nav>
+
+  <span class="header-status">
+    In early development
+  </span>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="hero-copy">
+
+    <h1>Serena</h1>
+
+    <p class="tagline">
+      The women-first smart wake-up
+    </p>
+
+    <p class="hero-description">
+      We’re developing a smart sleep mask that
+      learns from your sleep to help you wake up
+      more gently, on your own schedule.
+    </p>
+
+    <a class="button" href="#experience">
+      Try the wake-up experience
+    </a>
+
+  </div>
+
+  <figure class="hero-visual">
+
+    <div class="hero-image">
+
+      <img
+        src="serena-smart-sleep-mask.webp"
+        alt="Serena burgundy smart sleep mask"
+        width="1536"
+        height="1024"
+        fetchpriority="high"
+      >
+
+    </div>
+
+    <figcaption>
+      Serena product concept
+    </figcaption>
+
+  </figure>
+
+</section>
+
+<!-- PROBLEM -->
+
+<section class="problem">
+
+  <h2>
+    When was the last time you woke up feeling rested?
+  </h2>
+
+  <div>
+
+    <span class="problem-stat">48%</span>
+
+    <p>
+      of U.S. women don’t regularly wake up
+      feeling well-rested.
+    </p>
+
+    <a
+      class="source"
+      href="https://www.cdc.gov/nchs/products/databriefs/db559.htm"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      CDC National Health Interview Survey, 2024
+    </a>
+
+  </div>
+
+</section>
+
+<!-- WAKE-UP EXPERIENCE -->
+
+<section class="experience" id="experience">
+
+  <h2 class="experience-title">
+    Your alarm knows the time. What if it knew your sleep?
+  </h2>
+
+  <div class="experience-layout">
+
+    <div class="experience-copy">
+
+      <p>
+        Imagine you need to be up by
+        <strong>7:30 AM.</strong>
+      </p>
+
+      <p>
+        You choose how early you’re willing to
+        wake up. Serena would monitor your sleep
+        and look for a moment within that window
+        when waking might feel easier.
+      </p>
+
+      <p>
+        If that moment doesn’t come, your alarm
+        still goes off at 7:30 AM.
+      </p>
+
+    </div>
+
+    <div class="demo">
+
+      <label for="wakeRange">
+        How early would you like to wake up?
+      </label>
+
+      <output id="wakeTime" for="wakeRange">
+        7:00 AM
+      </output>
+
+      <svg
+        viewBox="0 0 600 250"
+        aria-hidden="true"
+      >
+
+        <path
+          d="M65 176 Q300 -4 535 176"
+          fill="none"
+          stroke="#460025"
+          stroke-width="1.4"
+          stroke-dasharray="5 7"
+          opacity=".45"
+        />
+
+        <circle
+          id="sun"
+          cx="378"
+          cy="96"
+          r="53"
+          fill="#FF684D"
+        />
+
+        <path
+          d="M0 190 Q155 105 330 187
+             Q470 240 600 145
+             L600 250 L0 250 Z"
+          fill="#C6B9EB"
+        />
+
+        <path
+          d="M0 214 Q190 270 360 191
+             Q485 135 600 211
+             L600 250 L0 250 Z"
+          fill="#460025"
+        />
+
+      </svg>
+
+      <input
+        type="range"
+        min="390"
+        max="435"
+        step="5"
+        value="420"
+        id="wakeRange"
+        aria-describedby="windowText"
+      >
+
+      <div class="range-labels">
+        <span>6:30 AM</span>
+        <span>7:15 AM</span>
+      </div>
+
+      <p
+        class="window-text"
+        id="windowText"
+        aria-live="polite"
+      >
+        Your 30-minute wake-up window
+        starts at 7:00 AM.
+      </p>
+
+      <p class="demo-note">
+        This example illustrates the concept
+        and does not set an alarm.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WOMEN FIRST -->
+
+<section class="women" id="women">
+
+  <svg
+    class="moon-art"
+    viewBox="0 0 440 80"
+    aria-hidden="true"
+  >
+
+    <circle cx="40" cy="40" r="35" fill="#460025"/>
+
+    <circle cx="130" cy="40" r="35" fill="#460025"/>
+    <circle cx="145" cy="31" r="28" fill="#EDBED3"/>
+
+    <circle cx="220" cy="40" r="35" fill="#FF684D"/>
+
+    <circle cx="310" cy="40" r="35" fill="#460025"/>
+    <circle cx="295" cy="31" r="28" fill="#EDBED3"/>
+
+    <circle cx="400" cy="40" r="35" fill="#460025"/>
+
+  </svg>
+
+  <div class="women-layout">
+
+    <h2>
+      Your sleep changes with you.
+    </h2>
+
+    <div class="women-copy">
+
+      <p>
+        Some mornings feel different, even when
+        your bedtime and alarm stay exactly the same.
+      </p>
+
+      <p>
+        We believe sleep technology should take
+        women’s physiology into account from
+        the very beginning.
+      </p>
+
+      <p>
+        As Serena develops, we plan to explore
+        how sleep patterns change across the
+        menstrual cycle, pregnancy and perimenopause.
+      </p>
+
+      <p>
+        Our ambition is to help each woman
+        understand what affects her sleep
+        and what makes her mornings better.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SURVEY -->
+
+<section class="research" id="research">
+
+  <div class="research-heading">
+
+    <h2>
+      We started by asking women.
+    </h2>
+
+    <p>
+      Our first survey of 79 women explored
+      morning fatigue, existing sleep habits
+      and interest in a smarter way to wake up.
+    </p>
+
+  </div>
+
+  <div class="findings">
+
+    <div>
+
+      <span class="finding-number">59%</span>
+
+      <p>
+        of women who already spend on wellness
+        said they would pay $100 or more for
+        Serena, compared with 13% of those
+        who don’t.
+      </p>
+
+    </div>
+
+    <div>
+
+      <span class="finding-number">71%</span>
+
+      <p>
+        of women who already wear a sleep mask
+        said they would use Serena.
+      </p>
+
+    </div>
+
+  </div>
+
+  <p class="research-note">
+    Serena’s preliminary consumer survey.
+    Findings reflect stated preferences among
+    respondents and require further validation.
+  </p>
+
+</section>
+
+<!-- GRANT PLAN -->
+
+<section class="next" id="next">
+
+  <h2>
+    What we’ll build next.
+  </h2>
+
+  <article class="plan-row">
+
+    <h3>U.S. market research</h3>
+
+    <p>
+      Understand how women approach sleep,
+      which problems they most want to solve
+      and what they would pay for Serena.
+    </p>
+
+  </article>
+
+  <article class="plan-row">
+
+    <h3>Our first working prototype</h3>
+
+    <p>
+      Build and test a functional sleep mask
+      capable of capturing eye-movement signals.
+      If funding allows, we’ll develop a second
+      version to refine the design or evaluate
+      alternative sensors.
+    </p>
+
+  </article>
+
+  <article class="plan-row">
+
+    <h3>Testing demand before launch</h3>
+
+    <p>
+      Launch a presale page to explore purchase
+      intent, test pricing and measure demand
+      before committing to production.
+    </p>
+
+  </article>
+
+</section>
+
+<!-- FOUNDERS -->
+
+<section class="team" id="team">
+
+  <h2>
+    Meet the women behind Serena.
+  </h2>
+
+  <div class="founders">
+
+    <article>
+
+      <h3>Rotem Bachar</h3>
+
+      <span class="role">Co-founder &amp; CEO</span>
+
+      <p>
+        Background in neuroscience, UX research
+        and strategic marketing. Works with
+        senior executives and engineers at
+        Mobileye to shape how advanced AI
+        technologies are communicated globally.
+      </p>
+
+    </article>
+
+    <article>
+
+      <h3>Ye'ela Zair</h3>
+
+      <span class="role">Co-founder, Science</span>
+
+      <p>
+        PhD candidate in Neuroscience leading
+        Serena’s sleep science and hardware
+        development, with a focus on translating
+        sleep research into wearable technology.
+      </p>
+
+    </article>
+
+    <article>
+
+      <h3>Diana Shkolnikov</h3>
+
+      <span class="role">
+        Co-founder, Product and Growth
+      </span>
+
+      <p>
+        4+ years of experience in data analytics,
+        BI, predictive modeling and performance
+        marketing. B.Sc. in Cognitive Neuroscience
+        and Psychology.
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="footer-logo">Serena</div>
+
+  <div class="footer-bottom">
+    <span>Women-first sleep technology</span>
+    <span>Currently in early development</span>
+    <a href="#top">Back to top</a>
+  </div>
+
+</footer>
+
+<script>
+
+const range = document.getElementById('wakeRange');
+const time = document.getElementById('wakeTime');
+const text = document.getElementById('windowText');
+const sun = document.getElementById('sun');
+
+function updateWakeWindow() {
+
+  const minutes = Number(range.value);
+
+  const hours = Math.floor(minutes / 60);
+  const mins = String(minutes % 60).padStart(2, '0');
+
+  const formattedTime = hours + ':' + mins + ' AM';
+
+  const windowLength = 450 - minutes;
+
+  const progress = (minutes - 390) / 45;
+
+  const x = 65 + 470 * progress;
+  const y = 176 - 360 * progress * (1 - progress);
+
+  time.textContent = formattedTime;
+
+  range.setAttribute('aria-valuetext', formattedTime);
+
+  sun.setAttribute('cx', x);
+  sun.setAttribute('cy', y);
+
+  text.textContent =
+    'Your ' + windowLength +
+    '-minute wake-up window starts at ' +
+    formattedTime +
+    ' and ends at 7:30 AM.';
+}
+
+range.addEventListener('input', updateWakeWindow);
+
+updateWakeWindow();
+
+</script>
+
+</body>
+</html>
